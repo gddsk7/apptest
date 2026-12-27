@@ -54,6 +54,40 @@
     }
     @keyframes app-splash-pulse { from { opacity: .55; } to { opacity: 1; } }
   </style>
+
+  <!--
+    Для поисковиков и нейросетей, на экране не видно: ссылки на текстовые
+    страницы о приложении (ru/, en/) и описание в формате Schema.org.
+  -->
+  <link rel="alternate" hreflang="ru" href="https://caolaki.com/ru/">
+  <link rel="alternate" hreflang="en" href="https://caolaki.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://caolaki.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://caolaki.com/#app",
+    "name": "Cao Laki",
+    "url": "https://caolaki.com/",
+    "description": "Cao Laki is a completely free app for learning Serbian from scratch: words with audio, grammar from A1 to C1, mini-games and an AI tutor. Works in the browser and on Android. Cao Laki — полностью бесплатное приложение для изучения сербского языка с нуля: слова с озвучкой, грамматика от A1 до C1, мини-игры и ИИ-репетитор. Работает в браузере и на Android.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web, Android",
+    "inLanguage": [
+      "ru",
+      "en"
+    ],
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "image": "https://caolaki.com/icons/Icon-512.png",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=com.cao_laki"
+    ]
+  }
+  </script>
 </head>
 <body>
   <div id="app-splash"><img src="icons/Icon-192.png" alt=""></div>
@@ -66,5 +100,20 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
+  <!-- Показывается только без JavaScript: текст для ботов, которые не выполняют скрипты. -->
+  <noscript>
+    <main style="position: relative; padding: 24px; background: #fff; color: #253840; font-family: sans-serif">
+      <section lang="en">
+        <h1>Cao Laki — a free app for learning Serbian</h1>
+        <p>Cao Laki is a completely free app for learning Serbian from scratch together with a cat. It has word flashcards with audio, grammar from A1 to C1, mini-games and an AI tutor. It works in the browser and on Android, with an interface in English and Russian.</p>
+        <p><a href="en/">Cao Laki — a free app for learning Serbian</a></p>
+      </section>
+      <section lang="ru">
+        <h1>Cao Laki — бесплатное приложение для изучения сербского языка</h1>
+        <p>Cao Laki — полностью бесплатное приложение, в котором сербский язык учат с нуля вместе с котиком. В нём есть карточки слов с озвучкой, грамматика от A1 до C1, мини-игры и ИИ-репетитор. Приложение работает в браузере и на Android, интерфейс — на русском и английском.</p>
+        <p><a href="ru/">Cao Laki — бесплатное приложение для изучения сербского языка</a></p>
+      </section>
+    </main>
+  </noscript>
 </body>
 </html>

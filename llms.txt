@@ -1,0 +1,20 @@
+# Cao Laki
+
+> Cao Laki is a completely free app for learning Serbian from scratch: words with audio, grammar from A1 to C1, mini-games and an AI tutor. Works in the browser and on Android.
+
+- More than 2,400 Serbian words with pictures, audio, translations and examples, grouped by topic and by level from A1 to C1.
+- 75 Serbian grammar topics with clear explanations. Almost all of them have exercises, and every mistake is explained.
+- An AI tutor that talks with you in Serbian, explains the rules and corrects your mistakes. Answer by voice or in writing.
+- Mini-games and daily tasks: build a sentence, spell a word from letters, choose the translation.
+- A cat to take care of: studying earns coins for food, and games lift its mood.
+- Serbian text in the Latin or Cyrillic alphabet, whichever you prefer.
+
+Interface languages: English, Russian. Price: free.
+
+## Links
+
+- [App](https://caolaki.com/): open the app in the browser
+- [About, in English](https://caolaki.com/en/): features, questions and answers
+- [О приложении, на русском](https://caolaki.com/ru/): возможности, вопросы и ответы
+- [Google Play](https://play.google.com/store/apps/details?id=com.cao_laki): Android version
+- [Privacy policy](https://caolaki.com/privacy-policy.html)
